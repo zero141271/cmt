@@ -1,0 +1,12 @@
+contact_links:
+  - name: "💬 提问和讨论"
+    url: "https://github.com/your-repo/discussions" 
+    about: "请在这里提问或参与讨论，而不是创建 Issue。"
+
+  - name: "🐞 Bug 反馈"
+    url: "https://your-ticketing-system.com" 
+    about: "我们的 Bug 反馈已迁移至新平台，请点击这里提交。"
+
+  - name: "💡 功能建议"
+    url: "https://your-feature-board.com"
+    about: "有新的想法？请在这里告诉我们。"
