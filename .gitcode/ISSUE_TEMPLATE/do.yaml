@@ -1,0 +1,40 @@
+# .github/ISSUE_TEMPLATE/do-not-create.yml
+
+name: "🚨 请勿在此处创建 Issue"
+description: "我们已迁移至其他平台处理问题，请不要使用此模板。"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # 🛑 请停止！不要在这里创建 Issue！
+        
+        **为了更高效地为您服务，本项目已不再使用 GitHub Issues 进行问题跟踪和讨论。**
+
+        所有在此处创建的 Issue 都将被 **自动、立即关闭**，并且不会得到任何回复。
+
+  - type: markdown
+    attributes:
+      value: |
+        ## ✅ 请根据您的情况前往正确的平台：
+
+        *   **报告 Bug 或提交问题？**
+            请访问我们的论坛：`https://your-forum-url.com/bug-reports`
+
+        *   **需要功能建议？**
+            请前往我们的讨论区：`https://your-discussion-board.com/features`
+
+        *   **有使用上的疑问？**
+            请查阅我们的官方文档：`https://your-docs-url.com` 或在 Stack Overflow 上提问。
+
+        *   **商业合作或私密问题？**
+            请发送邮件至：`contact@your-company.com`
+
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: "最终确认"
+      description: "在继续之前，请确认你已阅读并理解以上所有内容。"
+      options:
+        - label: "我已阅读并理解，我将前往上述正确的平台提交我的请求，而不是在这里创建 Issue。"
+          required: true # 设置为必选，强制用户阅读和勾选
+
