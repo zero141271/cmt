@@ -114,12 +114,3 @@ Your Name - [@yourtwitter](https://twitter.com/yourtwitter) - email@example.com
 Project Link: [https://github.com/yourusername/[project-name]](https://github.com/yourusername/[project-name])
 
 ---
-
-### 💡 如何使用这个模板：
-
-1.  **替换占位符**：将所有 `[...]` 中的内容替换为您项目的真实信息。
-2.  **调整代码块**：将 `Usage` 部分的代码示例改为您项目实际使用的语言（Python, JS, Go, Java 等）。
-3.  **添加徽章 (Badges)**：顶部的 Shields.io 徽章可以根据您的实际构建状态、测试覆盖率等进行更新。
-4.  **截图/GIF**：如果您的项目有界面，建议在 "About" 和 "Usage" 之间添加一张截图或演示 GIF，这能极大提升 README 的吸引力。
-
-如果您有特定的项目类型（比如是一个 React 前端项目，或者一个机器学习模型），请告诉我，我可以为您生成更针对性的内容！
