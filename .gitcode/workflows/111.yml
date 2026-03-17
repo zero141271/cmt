@@ -10,7 +10,6 @@ jobs:
           REPO_OWNER: "Hello_worldsss"
           REPO_NAME: "test0731"
         run: |
-          # GitCode的预定义变量 $CI_MERGE_REQUEST_IID 代表了PR的编号
           echo "为新PR #${CI_MERGE_REQUEST_IID} 添加标签..."
           
           # 调用API添加标签
